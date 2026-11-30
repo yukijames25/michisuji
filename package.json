@@ -1,0 +1,8 @@
+{
+  "name": "michisuji",
+  "version": "0.1.0",
+  "description": "決裁権限規程の表から稟議の承認ルート・合議先を出し、規程の穴と分割発注の疑いを見つける 1 枚の HTML",
+  "license": "MIT",
+  "private": true,
+  "scripts": { "test": "node tests/run.js" }
+}
